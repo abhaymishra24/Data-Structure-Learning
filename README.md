@@ -13,15 +13,15 @@ A data structure is a storage that is used to store and organize data. It is a w
 
 - Java <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="20" height="20"/>
 
-### Objective✍️
+### Objective
 - Make an effort to learn Array, List, sorting, Stack, Queue, Tree, Graph and more. 
 - Upskill myself with new technology.
 - Try to Make myself proficient in data structures and algorithms.
 - Try to develop skills in a variety of areas, including artificial intelligence, Database Management, data science, machine learning, etc.
 - Try to explore new things in technology using the Data Structure and algorithms methods in different programming languages.
 
-### Practicing and learning by myself🧑‍💻
+### Practicing and learning by myself
 I aim to learn new solutions and tackle Data Structure methods programming challenges ranging from basic to advanced levels. Learning new methods and features in Data Structure to upskill myself. Learn how to use the Data Structure techniques in different technologies and build real-world projects.
 
-### Thank you for visiting this repository😊
+### Thank you for visiting this repository
 Feel free to explore my other repositories and reach out to me for collaborations or discussions on new ideas and projects.🧑‍💻🚀
