@@ -1,7 +1,4 @@
 
-print("Hello world, this new file.")
-
-
 def number():
     k = int(input())
     m = int(input())
@@ -44,7 +41,3 @@ def number():
         
     
 number()
-
-
-# write normal program here - 
-
