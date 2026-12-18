@@ -4,7 +4,7 @@ In this project, I am working on various Data Structure techniques's questions a
 
 ![dsa logo](https://github.com/abhaymishra24/Data-Structure-Learning/blob/main/Data%20Structure.jpg)
 
-#### Definition of Data Structure - 
+### Definition of Data Structure - 
 A data structure is a storage that is used to store and organize data. It is a way of arranging data on a computer so that it can be accessed and updated efficiently. A data structure is not only used for organizing the data. It is also used for processing, retrieving, and storing data. There are different basic and advanced types of data structures that are used in almost every program or software system that has been developed. So we must have good knowledge about data structures.
 
 ### Using programming language-
@@ -24,4 +24,4 @@ A data structure is a storage that is used to store and organize data. It is a w
 I aim to learn new solutions and tackle Data Structure methods programming challenges ranging from basic to advanced levels. Learning new methods and features in Data Structure to upskill myself. Learn how to use the Data Structure techniques in different technologies and build real-world projects.
 
 ### Thank you for visiting this repository
-Feel free to explore my other repositories and reach out to me for collaborations or discussions on new ideas and projects.🧑‍💻🚀
+Feel free to explore my other repositories and reach out to me for collaborations or discussions on new ideas and projects.🚀
